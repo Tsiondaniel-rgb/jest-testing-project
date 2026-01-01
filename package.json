@@ -1,0 +1,11 @@
+{
+  "name": "tool",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --testEnvironment=node"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
